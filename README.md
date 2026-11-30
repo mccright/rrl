@@ -1033,6 +1033,26 @@ Wikipedia Summary: https://en.wikipedia.org/wiki/The_Awakening_(Chopin_novel)
 </details>
 
 
+<details><summary><a name="back_channel_by_stephen_l_carter"></a>Back Channel.  By Stephen L. Carter. 2014  </summary>
+
+### Back Channel. (17:33)  
+Audio: https://www.overdrive.com/media/1817942/back-channel  
+eBook: https://www.overdrive.com/media/1553311/back-channel  
+By [Stephen L. Carter](https://en.wikipedia.org/wiki/Stephen_L._Carter) and [here](https://law.yale.edu/stephen-l-carter) (1954 – )  
+
+Reading Notes: This [historical novel](https://en.wikipedia.org/wiki/Historical_fiction), [thriller](https://en.wikipedia.org/wiki/Thriller_(genre)), offers a new character into the story of the 1962 [Cuban Missle Crisis](https://en.wikipedia.org/wiki/Cuban_Missile_Crisis). I enjoyed it.  See the summaries below for more.  
+
+
+[From Wikipedia](https://en.wikipedia.org/wiki/Stephen_L._Carter#Novels):  
+>Back Channel (2014) is a thriller set against the background of the Cuban Missile Crisis. a second negotiation—the "back channel"—kept secret even from most of Kennedy's closest advisers. The protagonist, Margo Jensen, a 19-year-old black college student, finds both her courage and her intellect tested constantly as she is thrust unwillingly into the center of great events. She must risk her life as Kennedy's envoy and risk her reputation as (supposedly) Kennedy's lover, all the while seeking to uncover the hidden connection between her own family's past and the crisis unfolding around her. Real people here include Bobby Fischer, the 19-year-old chess champion of the United States and Aleksandr Fomin, head of the KGB's Washington station. Fictional characters from previous works include Jericho Ainsley (Jericho's Fall), Tori Elden (Palace Council), and Kimmer Madison (The Emperor of Ocean Park; New England White) as a toddler.  
+
+[Overdrive Summary](https://www.overdrive.com/media/1553311/back-channel):  
+>"October 1962. In Cuba: Soviet ships off-load what intelligence reveals to be nuclear missiles. In Washington, President Kennedy and his advisers are in furious debate over how long they can wait to discover what the Soviets intend before dropping the first bomb. And, in Ithaca, New York, Margo Jensen - a nineteen-year-old Cornell sophomore-is swept up in a bizarre concatenation of circumstances that will make of her the back channel liaison between Soviet Premier Khrushchev and Kennedy. Events unfold too quickly for her even to ask why me? But the stunning answer is revealed bit by bit as she is drawn ever more deeply into the crossfire of infighting between governmental agencies; into desperate negotiations to avoid nuclear war; and into the secrets of the extraordinary legacy she inherited from the father she never knew."  
+
+
+</details>
+
+
 <details><summary><a name="a_backpack_a_bear_by_lev_golinkin"></a>A Backpack, a Bear, and Eight Crates of Vodka -- A Memoir. By Lev Golinkin.  2014  </summary>
 
 ### A Backpack, a Bear, and Eight Crates of Vodka -- A Memoir. (9:00)  
@@ -1660,6 +1680,30 @@ Reader's Notes:
 This is an interesting application of space-time science current in the mid-20th century via *popular* science fiction of the time.  
 Librivox Summary:  
 >A surprise nuclear war may cause the End of the World, but not the way anyone could have imagined. A classic science fiction tale from Galaxy Magazine. ([Summary by Mark Nelson](https://librivox.org/the-city-at-worlds-end-by-edmond-hamilton/))  
+
+</details>
+
+
+<details><summary><a name="city_of_illusions_by_ursula_le_guin"></a>City of Illusions -- Hainish Cycle #3.  By Ursula K. Le Guin.  1967/2007  </summary>
+
+### City of Illusions.  (7:00)  
+Audio: https://www.overdrive.com/media/152754/city-of-illusions  
+eBook:   
+By [Ursula K. Le Guin](https://en.wikipedia.org/wiki/Ursula_K._Le_Guin)  (1929 – 2018)  
+
+Reading Notes: This is a complicated story told by a master at complicated stories. There are multiple sections that incorporate varying intersections between "men's" and "women's," "conqueror's" and "conquered's," and "alien's" and "human's" assumptions about each other and the actions that follow.  See the [Wikipedia Summary](https://en.wikipedia.org/wiki/City_of_Illusions) for more about this book.  
+
+Some key characters:  
+* Falk: A man with amber, cat-like eyes, no memory and an infant's motor skills when he arrives in the rural settlement of peaceful, technologically limited Forest People in Eastern North America. After six years with the Forest People Falk departs on a long, hazardous, trans-continental quest to learn his identity and history.  In the course of the story he learns that he is an alien/human hybrid from a planet called Werel. His original name was Agad Ramarren and he had great scientific knowledge and vast mental powers.  
+* Parth: A young human woman of the Forest People, who helps re-educate Falk. She becomes Falk's lover.  
+* Estrel: A young woman whom Falk meets after being captured by the Basnasska tribe in the great plains. She is Falk's ally and lover, and a human collaborator working for the Shing. She betrays Falk into the hands of the Shing.  
+* Ken Kenyek: A Shing mindhandler and scientist who attempts to deceive and manipulate Falk, and who *retrieves* Falk's Agad Ramarren memories.  
+
+Wikipedia Summary: [wikipedia.org/wiki/City_of_Illusions](https://en.wikipedia.org/wiki/City_of_Illusions)  
+
+Overdrive Summary:  
+>He is a full-grown man, alone in a dense forest, with no trail to show where he has come from and no memory to tell who or what he is. His eyes are not the eyes of a human. The forest people take him in and raise him, teaching him to speak, training him in the knowledge and lore of the forest, but they cannot solve the riddle of his past. At last, he sets out on a perilous quest to find his true self -- and discovers a universe of danger.  City of Illusions is a part of the acclaimed Hainish Cycle, set in a galaxy colonized hundreds of thousands of years ago by a variety of humanoid species. Since the golden age of the League of All Worlds, Earth, like the rest of the known worlds, has fallen to the Shing, who rule through subtle mind control. Scattered groups of humans endure in a state of paranoia and semibarbarism. Is there one who can stand against the Shing?  
+
 
 </details>
 
@@ -7603,6 +7647,8 @@ Reading Notes:
 
 
 </details>
+
+
 
 
 
