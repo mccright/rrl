@@ -3851,7 +3851,7 @@ Summary from Librivox:
 https://www.overdrive.com/media/5558574/klara-and-the-sun  
 By [Kazuo Ishiguro](https://en.wikipedia.org/wiki/Kazuo_Ishiguro) (1954 -- __ )  
 
-Reader's Notes: One path for artificial intelligence in our not-too-distant future.  
+Reader's Notes: One path for society, artificial intelligence and genetic engineering in our not-too-distant future.  
 We experience the story from the perspective of Klara, an AF (a solar-powered Artificial Friend).  Klara has exemplary observational skills but seems limited by what must have been her training data-set emphasizing human characteristics and communications and de-emphasizing the laws of the physical world.  This results in an *uneven* understanding of the world around her and an interesting story of committment and compassion.  
 CAUTION:  Learning story details by reading the excellent [wikipedia summary](https://en.wikipedia.org/wiki/Klara_and_the_Sun) might ruin (*maybe just "diminish"*) the reading experience for some because part of the Ishiguro's magic is in slowly, expertly, revealing new ideas and new threads of experience as the reader traverses his story.  
 
