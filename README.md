@@ -794,6 +794,23 @@ Overdrive Summary: [overdrive.com/media/11091111/the-art-spy](https://www.overdr
 </details>
 
 
+<details><summary><a name="assassination_bureau_by_jack_london"></a>The Assassination Bureau, Ltd. by Jack London and Robert L. Fish.  1963  </summary>
+
+### The Assassination Bureau, Ltd.  (4:37)  
+Audio: https://librivox.org/the-assassination-bureau-ltd-by-jack-london/  
+eBook: https://www.gutenberg.org/ebooks/75562  
+By [Jack London](https://en.wikipedia.org/wiki/Jack_London) (1876-1916) and [Robert L. Fish](https://en.wikipedia.org/wiki/Robert_L._Fish) (1912-1981)  
+
+Reading Notes:  I think that a reader might need to enjoy pre-WWI spy or action novels to stick with "The Assassination Bureau, Ltd."  
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Assassination_Bureau,_Ltd](https://en.wikipedia.org/wiki/The_Assassination_Bureau,_Ltd)  
+
+[Project Gutenberg Summary](https://www.gutenberg.org/ebooks/75562):  
+>"The Assassination Bureau, Ltd." by Jack London and Robert L. Fish is a thriller novel begun in 1910 and completed in 1963. The story follows Ivan Dragomiloff, founder of a secret assassination agency that eliminates evildoers—but only those truly deserving of death. In an unexpected twist, Dragomiloff finds himself pitted against his own organization. London abandoned the manuscript after writing 20,000 words, unable to find a satisfying conclusion. Nearly fifty years after his death, Fish completed the novel using London's notes and an outline from his widow.  
+
+</details>
+
+
 <details><summary>At the Mountains of Madness.  By H. P. Lovecraft.  1936 </summary>
 
 ### At the Mountains of Madness. (4:13)  
