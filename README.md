@@ -1985,46 +1985,6 @@ Reading Notes: Raised on thin charicature of Daniel Boone as an early American f
 </details>
 
 
-<details><summary><a name="the_dark_forest_by_cixin_liu"></a>The Dark Forest -- Remembrance of Earth's Past trilogy, Book #2. By Cixin Liu. 2008/English translation in 2015 </summary>
-
-### The Dark Forest -- Remembrance of Earth's Past Book #2.  (13:26)  
-Audio: https://www.overdrive.com/media/2259676/the-dark-forest  
-eBook: https://www.overdrive.com/media/2062636/the-dark-forest  
-By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
-
-Reading Notes: If you have not already done so, you might try to read book #1 in this [hard science fiction](https://en.wikipedia.org/wiki/Hard_science_fiction) [trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past) -- The [Three-Body Problem](#the_three_body_problem_by_cixin_liu) -- first.  
-Following the events of [The Three Body Problem](#the_three_body_problem_by_cixin_liu), (*most of*) humanity *unites* to defend Earth against the invasion fleet of the alien planet Trisolaris, which will arrive in approximately 400 years. Then this story, epic in scope and depth, gets both interesting and sometimes confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/The_Dark_Forest) if you want to know more*...)  
-
-A couple passages from the book:  
-The Dark Forest-Year 3, Crisis Era, Part Seven:  
-Technologies favor small countries.  Giving them often unforeseen advantages over large countries. Examples included nuclear weapons or very low cost cruise missles, both of which helped smaller countries gain advantage over larger *more powerful* countries.
-
-The Dark Forest-Year 205, Crisis Era Part 19:  
->Two axioms for cosmic civilizations:  
->1. Survival is the primary need of civilization.  
->2. Civilization continuously grows and expands but the total matter in the universe remains constant.  
-
-
-"*Unites*" (above) is an oversimplification. Tensions between cultures remain -- maybe are amplified -- throughout this book.  Also, after reading [volume one](#the_three_body_problem_by_cixin_liu) of this [trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past) I read "[Three Interpretations of ‘The Three-Body Problem’](https://www.nytimes.com/2024/04/12/opinion/three-body-problem.html)" by Ross Douthat, "[Liu Cixin’s War of the Worlds](https://www.newyorker.com/magazine/2019/06/24/liu-cixins-war-of-the-worlds)" by Jiayang Fan and "[China’s Arthur C. Clarke](https://www.newyorker.com/books/page-turner/chinas-arthur-c-clarke)" by Joshua Rothman and I think they helped me see additional *layers* in Liu's stories.  I recommend these three essays to anyone hoping to get the most out of this author's works.  
-
-Characters:  
-* Ye Wenjie - Astrophysicist who initiated contact between Earth and Trisolaris. Spiritual leader of the Earth Trisolaris Organization (ETO), the network of pro-Trisolaris human agents on Earth.  
-* Zhang Beihai - Political commissar in the PLA Navy and later the Chinese Space Force, responsible for promoting "triumphalism": the conviction that Earth will eventually prevail over Trisolaris. He secretly believes Earth is doomed and escape to another Solar System is the only option.  
-* Shi Qiang - Nicknamed Da Shi, the Wallfacer Program's Head of Security who becomes a close ally to Luo Ji. (appears in [The Three Body Problem](#the_three_body_problem_by_cixin_liu))  
-* Ding Yi - Theoretical physicist, the first human to physically make contact with a Trisolaran object. (appears in [The Three Body Problem](#the_three_body_problem_by_cixin_liu))  
-* Zhuang Yan - Graduate of the Central Academy of Fine Arts, she marries Luo Ji.  
-* Frederick Tyler - Wallfacer.  Former US Secretary of Defense, suggests feigning defection to the Trisolaran fleet in order to launch an attack. His plan is exposed by Wallbreaker "von Neumann".  
-* Manuel Rey Diaz - Wallfacer.  Former President of Venezuela, suggests threatening mutual assured destruction by crashing Mercury into the Sun to destroy the Solar System. His plan is exposed by Wallbreaker "Mozi".  
-* Bill Hines - Wallfacer.  English neuroscientist, physicist and former President of the European Commission, suggests using brain-manipulating technology to spread *defeatism* to promote *escapism*. His plan is exposed by the Wallbreaker "Aristotle", who is actually his wife Yamasugi Keiko.  
-* Luo Ji - Wallfacer.  Ex-astronomer and sociologist. He forces a truce by threatening to broadcast Trisolaris' position which will invite its destruction by a third party (*see: the "[Dark forest hypothesis](https://en.wikipedia.org/wiki/Dark_forest_hypothesis)"*.  
-
-Wikipedia Summary: [wikipedia.org/wiki/The_Dark_Forest](https://en.wikipedia.org/wiki/The_Dark_Forest)  
-
-This is book #2 of the ["Remembrance of Earth's Past" trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past).  
-
-</details>
-
-
 <details><summary><a name="darkwater_by_w_e_b_du_bois"></a>Darkwater: Voices From Within the Veil. by W. E. B. Du Bois. 1920  </summary>
 
 ### Darkwater: Voices From Within the Veil.  (7:13)  
@@ -5940,6 +5900,60 @@ Reader's Notes: This book is an extension of the [Tom Clancy](https://en.wikiped
 </details>
 
 
+<details><summary><a name="the_three_body_problem_by_cixin_liu"></a>Remembrance of Earth's Past trilogy, Book #1: The Three-Body Problem. By Cixin Liu. 2006/2014 </summary>
+
+### The Three-Body Problem -- Remembrance of Earth's Past.  (13:26)  
+Audio: https://www.overdrive.com/media/2001573/the-three-body-problem  
+eBook: https://www.overdrive.com/media/1582288/the-three-body-problem  
+By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
+
+Reading Notes: This story is told as a [nonlinear narrative](https://en.wikipedia.org/wiki/Nonlinear_narrative). In that context, it's central character is Ye Wenjie, an astrophysics graduate who saw her father get beaten to death during the [Cultural Revolution](https://en.wikipedia.org/wiki/Cultural_Revolution) (1966-1976) and she was also identified as a traitor, sent to a labor camp and later sentenced to prison. Because of her training and the content of a paper she published while attending university, she was recruited to participate in a secret Chinese military project involving high powered radio transmissions and monitoring.  Then it gets both interesting and confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)) if you want to know more*...)  
+
+Wikipedia Summary: https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)  
+
+</details>
+
+
+<details><summary><a name="the_dark_forest_by_cixin_liu"></a>Remembrance of Earth's Past trilogy, Book #2: The Dark Forest. By Cixin Liu. 2008/2015 </summary>
+
+### The Dark Forest -- Remembrance of Earth's Past Book #2.  (13:26)  
+Audio: https://www.overdrive.com/media/2259676/the-dark-forest  
+eBook: https://www.overdrive.com/media/2062636/the-dark-forest  
+By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
+
+Reading Notes: If you have not already done so, you might try to read book #1 in this [hard science fiction](https://en.wikipedia.org/wiki/Hard_science_fiction) [trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past) -- The [Three-Body Problem](#the_three_body_problem_by_cixin_liu) -- first.  
+Following the events of [The Three Body Problem](#the_three_body_problem_by_cixin_liu), (*most of*) humanity *unites* to defend Earth against the invasion fleet of the alien planet Trisolaris, which will arrive in approximately 400 years. Then this story, epic in scope and depth, gets both interesting and sometimes confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/The_Dark_Forest) if you want to know more*...)  
+
+A couple passages from the book:  
+The Dark Forest-Year 3, Crisis Era, Part Seven:  
+Technologies favor small countries.  Giving them often unforeseen advantages over large countries. Examples included nuclear weapons or very low cost cruise missles, both of which helped smaller countries gain advantage over larger *more powerful* countries.
+
+The Dark Forest-Year 205, Crisis Era Part 19:  
+>Two axioms for cosmic civilizations:  
+>1. Survival is the primary need of civilization.  
+>2. Civilization continuously grows and expands but the total matter in the universe remains constant.  
+
+
+"*Unites*" (above) is an oversimplification. Tensions between cultures remain -- maybe are amplified -- throughout this book.  Also, after reading [volume one](#the_three_body_problem_by_cixin_liu) of this [trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past) I read "[Three Interpretations of ‘The Three-Body Problem’](https://www.nytimes.com/2024/04/12/opinion/three-body-problem.html)" by Ross Douthat, "[Liu Cixin’s War of the Worlds](https://www.newyorker.com/magazine/2019/06/24/liu-cixins-war-of-the-worlds)" by Jiayang Fan and "[China’s Arthur C. Clarke](https://www.newyorker.com/books/page-turner/chinas-arthur-c-clarke)" by Joshua Rothman and I think they helped me see additional *layers* in Liu's stories.  I recommend these three essays to anyone hoping to get the most out of this author's works.  
+
+Characters:  
+* Ye Wenjie - Astrophysicist who initiated contact between Earth and Trisolaris. Spiritual leader of the Earth Trisolaris Organization (ETO), the network of pro-Trisolaris human agents on Earth.  
+* Zhang Beihai - Political commissar in the PLA Navy and later the Chinese Space Force, responsible for promoting "triumphalism": the conviction that Earth will eventually prevail over Trisolaris. He secretly believes Earth is doomed and escape to another Solar System is the only option.  
+* Shi Qiang - Nicknamed Da Shi, the Wallfacer Program's Head of Security who becomes a close ally to Luo Ji. (appears in [The Three Body Problem](#the_three_body_problem_by_cixin_liu))  
+* Ding Yi - Theoretical physicist, the first human to physically make contact with a Trisolaran object. (appears in [The Three Body Problem](#the_three_body_problem_by_cixin_liu))  
+* Zhuang Yan - Graduate of the Central Academy of Fine Arts, she marries Luo Ji.  
+* Frederick Tyler - Wallfacer.  Former US Secretary of Defense, suggests feigning defection to the Trisolaran fleet in order to launch an attack. His plan is exposed by Wallbreaker "von Neumann".  
+* Manuel Rey Diaz - Wallfacer.  Former President of Venezuela, suggests threatening mutual assured destruction by crashing Mercury into the Sun to destroy the Solar System. His plan is exposed by Wallbreaker "Mozi".  
+* Bill Hines - Wallfacer.  English neuroscientist, physicist and former President of the European Commission, suggests using brain-manipulating technology to spread *defeatism* to promote *escapism*. His plan is exposed by the Wallbreaker "Aristotle", who is actually his wife Yamasugi Keiko.  
+* Luo Ji - Wallfacer.  Ex-astronomer and sociologist. He forces a truce by threatening to broadcast Trisolaris' position which will invite its destruction by a third party (*see: the "[Dark forest hypothesis](https://en.wikipedia.org/wiki/Dark_forest_hypothesis)"*.  
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Dark_Forest](https://en.wikipedia.org/wiki/The_Dark_Forest)  
+
+This is book #2 of the ["Remembrance of Earth's Past" trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past).  
+
+</details>
+
+
 <details><summary><a name="remote_control_by_nnedi_okorafor"></a>Remote Control. By Nnedi Okorafor.  2021 </summary>
 
 ### Remote Control (4:07)  
@@ -6923,22 +6937,6 @@ Review By Claire Jarvis: [https://www.nytimes.com/...thousand-ships-natalie-hayn
 </details>
 
 
-<details><summary><a name="the_three_body_problem"></a>The Three-Body Problem -- Remembrance of Earth's Past trilogy, Book #1. By Cixin Liu. 2014 </summary>
-
-### The Three-Body Problem -- Remembrance of Earth's Past Book #1.  (13:26)  
-Audio: https://www.overdrive.com/media/2001573/the-three-body-problem  
-eBook: https://www.overdrive.com/media/1582288/the-three-body-problem  
-By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
-
-Reading Notes: This story is told as a [nonlinear narrative](https://en.wikipedia.org/wiki/Nonlinear_narrative). In that context, it's central character is Ye Wenjie, an astrophysics graduate who saw her father get beaten to death during Mao's [Cultural Revolution](https://en.wikipedia.org/wiki/Cultural_Revolution) (1966-1976) and she was also identified as a traitor, sent to a labor camp and later sentenced to prison. Because of her training and the content of a paper she published while attending university, she was recruited to participate in a secret Chinese military project involving high powered radio transmissions and monitoring.  Then it gets both interesting and confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)) if you want to know more*...)  
-
-Wikipedia Summary: https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)  
-
-This is book #1 of the [`Remembrance of Earth's Past` trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past).  
-
-</details>
-
-
 <details><summary><a name="to_be_taught_if_fortunate_by_becky_chambers"></a>To Be Taught, If Fortunate. By Becky Chambers. 2019 </summary>
 
 ### To Be Taught, If Fortunate. (5:00)  
@@ -7497,6 +7495,26 @@ https://www.penguinrandomhouse.com/books/318833/the-womans-hour-by-elaine-weiss/
 By [Elaine Weiss](https://elaineweiss.com/bio/), 2019, Penguin Random House  
 
 Reading notes: This is a close-up on Nashville and the people working there in the summer of 1920 as Tennessee becomes the final ratification of the 19th Amendment.  
+
+</details>
+
+
+<details><summary><a name="the_women_by_kristin_hannah"></a>The Women -- A Novel. By Kristin Hannah. 2024  </summary>
+
+### The Women -- A Novel. (15:00)  
+Audio: https://www.overdrive.com/media/9852641/the-women  
+eBook: https://www.overdrive.com/media/9768977/the-women  
+By [Kristin Hannah](https://en.wikipedia.org/wiki/Kristin_Hannah) and on [her site](https://kristinhannah.com/about-kristin-bio/) (1960 – )  
+
+
+Reading Notes: This is a [historical fiction](https://en.wikipedia.org/wiki/Historical_fiction) novel centered around Frances "Frankie" McGrath, a young nurse from a well-off Southern California family who enlists in the [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) and serves during the [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War). *Frankie* arrives in Vietnam a naive, inexperienced nursing school graduate, and is trained (often literally *under fire*) into a skilled trauma and surgical nurse by two seasoned nurses Ethel and Barb and by doctors who recognize her desire to learn and to serve.  There is a lot of chaos and gore along the way through her initial enlistment and volunteering for another year.  She also has two ill-fated romances before returning back to her home in Southern California -- where nobody wants to hear about her experience in Vietnam. She has the support of Ethel and Barb, and later hew parents, as she deals with post-traumatic stress disorder, addiction and depression.  The liar Rey and the doctor Henry add extreme complications.  
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Women_(Hannah_novel)](https://en.wikipedia.org/wiki/The_Women_(Hannah_novel))  
+
+Review by [Beatriz Williams](): [nytimes.com/2024/02/01/.../the-women-kristin-hannah.html](https://www.nytimes.com/2024/02/01/books/review/the-women-kristin-hannah.html)  
+Kirkus Reviews: [kirkusreviews.com/.../the-women-hannah/](https://www.kirkusreviews.com/book-reviews/kristin-hannah/the-women-hannah/)  
+Review by Alice Cary: [bookpage.com/.../the-women-kristin-hannah-book-review/](https://www.bookpage.com/reviews/the-women-kristin-hannah-book-review/)  
+
 
 </details>
 
