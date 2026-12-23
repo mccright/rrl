@@ -3911,8 +3911,8 @@ By [Olaf Stapledon, AKA William Olaf Stapledon](https://en.wikipedia.org/wiki/Ol
 
 Reading Notes: *Thank you Noah Diegel for recommending this book*. This is "[a *future history* of 18 successive species of humanity](https://en.wikipedia.org/wiki/Olaf_Stapledon#Works)" "[of which contemporary humans are the first](https://en.wikipedia.org/wiki/Last_and_First_Men#)."  Its scope is enormous, starting in the late 1920s through the following two billion years.  The author, from the perspective of a man born in 1886 and writing in the late 1920s, describes atomic energy, genetic engineering, engineering at the atomic level, space flight, engineered biological weapons, terraforming, evolution resulting in the differentiation of the two ancient sexes into many sub-sexes with distinctive temperaments, [borg](https://en.wikipedia.org/wiki/Borg)-like telepathic communication and much, much more. NOTE: At some points in In his approach to race in this story-telling, the author sometimes employs negative stereotypes, particularly African American, Native American and Jewish stereotypes, as well as negative treatment of those who are *disabled* or sometimes simply *different* and in that context his use of derogatory terms may be hurtful to some readers.  
 
-Rough running notes written on my phone while listening to and then reading this book:  
-<details>
+
+<details><summary>Rough running notes written on my phone while listening to and then reading this book:</summary>
 
 Europe erupts into violence (*again*). France attacks England....  
 All countries began aligning with either China or the USA.  
