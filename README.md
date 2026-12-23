@@ -3900,6 +3900,111 @@ By [John Wood Campbell, Jr.](https://en.wikipedia.org/wiki/John_W._Campbell) (19
 
 
 <details>
+<summary><a name="last_and_first_men_by_olaf_stapledon"></a>Last And First Men -- SF Masterworks,11.  By Olaf Stapledon. 1930 </summary>
+
+### Last and First Men.  (15:21)  
+Audio: https://librivox.org/last-and-first-men-by-olaf-stapledon/  
+Audio: https://www.overdrive.com/media/1850679/last-and-first-men  
+eBook: https://www.overdrive.com/media/13714778/last-and-first-men
+eBook and text: https://www.gutenberg.org/ebooks/79003  
+By [Olaf Stapledon, AKA William Olaf Stapledon](https://en.wikipedia.org/wiki/Olaf_Stapledon)  (1886 – 1950)  
+
+Reading Notes: *Thank you Noah Diegel for recommending this book*. This is "[a *future history* of 18 successive species of humanity](https://en.wikipedia.org/wiki/Olaf_Stapledon#Works)" "[of which contemporary humans are the first](https://en.wikipedia.org/wiki/Last_and_First_Men#)."  Its scope is enormous, starting in the late 1920s through the following two billion years.  The author, from the perspective of a man born in 1886 and writing in the late 1920s, describes atomic energy, genetic engineering, engineering at the atomic level, space flight, engineered biological weapons, terraforming, evolution resulting in the differentiation of the two ancient sexes into many sub-sexes with distinctive temperaments, [borg](https://en.wikipedia.org/wiki/Borg)-like telepathic communication and much, much more. NOTE: At some points in In his approach to race in this story-telling, the author sometimes employs negative stereotypes, particularly African American, Native American and Jewish stereotypes, as well as negative treatment of those who are *disabled* or sometimes simply *different* and in that context his use of derogatory terms may be hurtful to some readers.  
+
+Rough running notes written on my phone while listening to and then reading this book:  
+<details>
+
+Europe erupts into violence (*again*). France attacks England....  
+All countries began aligning with either China or the USA.  
+China dominated by the party and the President.  
+World economic directorate replaces national governments as the primary governing body.  
+Humankind developed an obsession with flight and dancing -- sometimes concurrently. 
+African Americans were forbidden many of the rights of citizenship.  
+White Americans developed a holiday for "Sacred Lynching" of selected African Americans. They also viewed Jews (*the only financiers left*) with "universal hate and even physical repulsion" -- both were expression of *white's* frustration with their lives.  
+*Subnormal* humans were sterilized.  
+Humans organized phallic cults and intellectual (*Greek Socratics*) cults.  
+Humans began to realize that they were running out of energy (*which they viewed simply as coal and oil*),  
+In response, they engaged in biological war…  
+4000 years of the 1st 
+117,000 years (*10% of agriculturalists remained alive, women were for sex and reproduction*) iron was inaccessible and man was reduced to an early stone age state (using the most crudely chipped rocks and "*on almost every one they engraved the same pathetic symbol, the Swastika or cross*")  
+15,000 years  
+10,000,000 years == the first dark ages  
+Races evolved as did diversity  
+Peruvian "stock" revived and spread. "The Incas were, at last a triumph over their conqueror."  
+
+Second men  
+They had lost use of metals, but were in search of them.  
+Physically smaller than first men.  
+Some Second Men were enslaved by *simians* with poisoned arrows in Africa.  
+Ultimately the *Simian* race killed most of the invading second men by infecting them with a microbe.  
+Wait another thousand years...  
+Glacial epoch...  
+Epidemic of diseases...  
+Spontaneous change in second man. Their brains became oversized for their skulls.  
+
+Vaporous Martians briefly visit earth.  
+Martian visitors had exterminated all other races of beings on Mars.  
+After a difficult first day, they returned to Mars.  
+A second wave returned better prepared and began to gather/consume earth’s alpine lakes as well as all nearby fauna.  They also found some diamonds that they coveted.  
+The Martians consumed vast areas of the earth’s green vegetation and killed millions of humans.  
+Man figured out how to attack the Martians with electric instruments that created artificial lightning, and drove them off the earth.  
+Some of the Martian sub-units infected humans, withering an enormous fraction of the adult human population.  
+That cycle repeated every roughly 400 years for 50,000 years.  
+After Martians established a lasting colony on earth, it evolved for 300,000 years.  
+Humans rebuilt and evolved into a healthy humanity.  
+Martians and humans began to share with each other.  
+Humans again waged biological war against the Martians, but the weapon also attacked humans.  
+…all except a small subset living in the tropics.  
+
+30,000,000 passed, while the remaining humans remained stagnant.  
+
+After 40,000,000 years the Third men appear. six fingered, big eared, fine mental capacity, and short lived (often committed suicide as their powers waned).  
+
+The 3rd men — super brain:  
+Brain 40 feet across, mature hands, a very limited body and mechanical assistance for many bodily functions.  
+
+The 4th Men:  
+Built upon a base of the  
+Totally subordinated to the great brains.  
+
+The 5th Men:  
+Invented a new species of human with wildly-engineered body and brain.  
+Tried to dampen the extremes of their urges.  They were supposed to mature through their first 200 years and then extend adulthood over 2000 years.  
+The Fifth Men had brown skin, a sensitive sixth finger and were twice the height of *normal* Fourth Men humans.  
+They were fashioned for high sensitivity and enormous strength.  
+They had telepathic communication with all other 5th men.  
+The experiment turned against the 3rd and 4th men -- killing all of them.  
+The 5th Men evolved themselves to each live for 50,000 years. 
+
+After millions of years they noticed that the moon’s orbit was decaying and would destroy earth within 10 million years.  They developed space flight and tried to colonize Venus.  They used electrolysis to extract oxygen from the ocean to help make the atmosphere support human life.  Once the atmosphere was enhanced enough, specially bred earth plants were transplanted. The ocean-living "Venerians" didn’t welcome the 5th Men.  The humans decided to destroy all the native "Venerians," and did so.  
+Even with their best efforts, only a small number of individuals could be supported on the very limited land.  
+
+Millions of years of evolution created a "primitive" race — the sixth men — appeared, along with a seal-like "*subhuman*" species.  
+The 6th Men killed off the aquatic "subhumans*.  
+250 million years of human and cultural evolution continued.  
+The sixth men were interested in flight and created a flying version of the race.  
+
+The seventh men:  
+They had a pair of flying membranes.  
+They had a smaller brain and a roughly 50 year lifespan.  
+The race endured for 100,000,000 years.  
+Over that time, a flightless land-bound subspecies appeared and re-developed technology.  
+
+The terrestrial eighth men.  
+They detected activity implying that the sun would transform into a white dwarf.  
+Then they detected another astronomical body that was headed for the sun.  
+Their collision would wipe out the inner planets.  
+They decided that the only next option was to populate Neptune. They would use atomic energy to heat an area for living.  
+That migration was approximately 1,000,000,000 years after the writing of this story (the late 1920s).  
+The migration was successful, and human evolution continued...
+
+After some 2 billion years from the writing of this book, humans and human culture collapsed, and seeing **the end** some member(s) of *the Brotherhood of the Condemned* reached out to the author to narrate *human history*.  
+
+
+</details>
+
+
+<details>
 <summary><a name="last_of_the_vikings_by_johan_bojer"></a>The Last of the Vikings.  By Johan Bojer.  1921/English 1923</summary>
 
 ### The Last of the Vikings. (9:17)  
@@ -7697,25 +7802,6 @@ eBook: https://www.overdrive.com/media/9161050/valiant-women
 By [Lena S. Andrews](https://cissm.umd.edu/our-community/faculty-staff/lena-andrews) and [ttps://www.lenaandrews.com](https://www.lenaandrews.com)  ( – )  
 
 Reading Notes:   
-
-
-</details>
-
-
-
-<details>
-<summary><a name="last_and_first_men_by_olaf_stapledon"></a>Last and first men -- SF Masterworks,11.  By Olaf Stapledon. </summary>
-
-### Last and First Men.  
-Audio:   
-eBook: https://www.overdrive.com/media/1850679/last-and-first-men  
-By [Olaf Stapledon, AKA William Olaf Stapledon](https://en.wikipedia.org/wiki/Olaf_Stapledon)  (1886 – 1950)  
-
-Reading Notes: *Thank you Noah Diegel for recommending this book*.  
-
-Wikipedia Summary: https://en.wikipedia.org/wiki/Last_and_First_Men  
-[OverDrive Summary](https://www.overdrive.com/media/1850679/last-and-first-men):  
->This text is not so much a novel as a history of the future Over the course of 2,000 million years it describes the evolutionary rise and fall of eighteen distinct races of men, of which Homo sapiens is the first and most primitive.  
 
 
 </details>
