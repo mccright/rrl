@@ -3540,7 +3540,25 @@ Reading Notes: This book outlines the lives of [John Charles Frémont](https://e
 </details>
 
 
-<details><summary>Imperium in Imperio: A Study of the Negro Race Problem. By Sutton Griggs, 1899</summary>
+<details><summary><a name="the_immortals_by_david_duncan"></a>The Immortals. By David Duncan. 1960 </summary>
+
+### The Immortals. (1:10)  
+(*as published in Galaxy Magazine October 1960*)  
+Audio: https://librivox.org/more-scientists-do-science-in-space-ed-reads-sci-fi-vol-xi-by-various/  
+eBook: [ia801605.us.archive.org/...file=Immortals%2C The - David Duncan%2C 2016 (25p).pdf](https://ia801605.us.archive.org/view_archive.php?archive=/33/items/GutenbergENzip/16.zip&file=Immortals%2C%20The%20-%20David%20Duncan%2C%202016%20%2825p%29.pdf)  
+online Access: https://archive.org/details/Galaxy_v19n01_1960-10/page/193/mode/1up  
+By [David Duncan](https://en.wikipedia.org/wiki/David_Duncan_(writer))  (1913 – 1999)  
+
+Reading Notes: Published in October 1960, this story follows a a pair of early 21st century scientists who learn about the impacts of their creations, and in doing so, may withold them from humankind. It incorporates some interesting technology and assumptions that, as I was reading in late Fall of 2026, I found especially thought-provoking in the context of the AI developments of that time.  
+* Scientist Dr. Clarence Peccary discovered an organic compound that controlled the insects' aging process and that if it were administered artificially, it could keep insects in any stage of development almost indefinitely.  Dr. Peccary's contribution was the synthesys of "this extract -- which affected only insects -- with protein elements that could be assimilated by mammals and humans." He called it Y Hormone, the Y for *Youth*.  
+* Scientist Roger Staghorn invented a massive digital computer he called "Humanac" in order to help develop a "*true science of history*."  It contained "unparalled" amounts of memory, the laws of the physical universe, as well as "*the complete known history of the earth and the human race*."  It was used to predict the future consequences of any hypothetical event.  In practice, the Humanac "produced visually (and auditorily) the events of the time and place for which the controls were set."  But it could not explain the predictions produced on its color screen and clear audio.  It was limited to showing the highest probability events at specified times given specific inputs. It left it up to the humans involved in any experiment to figure out why things happened the way that Humanac predicted.  
+
+When they added the *Y Hormone* to Humanac's memory and then reviewed the status of Dr. Peccary's home town 100 years in the future, they do not find what Dr. Peccary hoped for...  
+
+</details>
+
+
+<details><summary><a name="imperium_in_imperio_by_sutton_griggs"></a>Imperium in Imperio: A Study of the Negro Race Problem. By Sutton Griggs, 1899</summary>
 
 ### Imperium in Imperio: A Study of the Negro Race Problem (5:23)  
 https://librivox.org/imperium-in-imperio-by-sutton-griggs/  
