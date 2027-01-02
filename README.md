@@ -572,6 +572,8 @@ Some Quotes from the book:
 
 </details>
 
+A collection of quotes from the book is available on [wikiquote](https://en.wikiquote.org/wiki/Anathem).  
+
 </details>
 
 
@@ -2225,6 +2227,9 @@ Published 1995, pages 455
 Reading Notes:  ..."nanotechnology made nearly anything possible, and so the cultural role in deciding what *should* be done with it had become far more important than imagining what *could* be done with it." (page 37)  This book [covers a lot of territory](https://en.wikipedia.org/wiki/The_Diamond_Age).  Written in the early 1990s, Stephenson created a world in the 3rd or 4th decade of the 21st century where nanotechnology had changed *everything* and humanity was characterized by extreme tribalism.  
 
 Wikipedia Summary: https://en.wikipedia.org/wiki/The_Diamond_Age  
+
+There are quotes from this book available on [wikiquotes](https://en.wikiquote.org/wiki/The_Diamond_Age).  
+
 
 </details>
 
@@ -6077,6 +6082,23 @@ This is book #2 of the ["Remembrance of Earth's Past" trilogy](https://en.wikipe
 </details>
 
 
+<details><summary><a name="deaths_end_by_cixin_liu"></a>Remembrance of Earth's Past trilogy, Book #3: Death's End. By Cixin Liu. 2010/2016 </summary>
+
+### Death's End -- Remembrance of Earth's Past Book #3.  (13:26)  
+Audio: https://www.overdrive.com/media/2938117/deaths-end  
+eBook: https://www.overdrive.com/media/2192624/deaths-end  
+By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
+
+Reading Notes: If you have not already done so, you might try to read [book #1](#the_three_body_problem_by_cixin_liu) and [book #2](#the_dark_forest_by_cixin_liu) in this [hard science fiction](https://en.wikipedia.org/wiki/Hard_science_fiction) trilogy first.  
+Then it gets both interesting and confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/Death%27s_End) if you want to know more*...).  
+
+Wikipedia Summary: https://en.wikipedia.org/wiki/Death%27s_End  
+
+This is book #3 of the [`Remembrance of Earth's Past` trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past).  
+
+</details>
+
+
 <details><summary><a name="remote_control_by_nnedi_okorafor"></a>Remote Control. By Nnedi Okorafor.  2021 </summary>
 
 ### Remote Control (4:07)  
@@ -7056,6 +7078,19 @@ Reading Notes: This is a humorous novel retells the mythology of the Trojan war 
 Wikipedia summary: https://en.wikipedia.org/wiki/A_Thousand_Ships  
 
 Review By Claire Jarvis: [https://www.nytimes.com/...thousand-ships-natalie-haynes...](https://www.nytimes.com/2021/03/09/books/review/2034-elliot-ackerman-james-stavridis-thousand-ships-natalie-haynes-slash-and-burn-claudia-hernandez.html)  
+
+</details>
+
+
+<details><summary><a name=till_death_by_helen_r_hull"></a>"Till death—" by Helen R. Hull. 1917  </summary>
+
+### "Till death—"  
+eBook: https://www.gutenberg.org/ebooks/80003  
+By [Helen R. Hull (Helen Rose)](https://en.wikipedia.org/wiki/Helen_Rose_Hull) (1888 - 1971)  
+
+Reading Notes: [Glacius on Frostclick](https://www.frostclick.com/wp/index.php/2026/11/25/till-death-helen-r-hulls-free-1917-story-of-a-marriage-at-the-breaking-point/) describes this short story better than me:  
+>"...a small, ruthless piece of domestic realism: over a breakfast table and a washtub, a sick woman who dares to keep her job faces a husband who regards her as property, while their daughter Letty hovers in the doorway. In two pages Hull sketches a marriage, a class and an entire argument for why a wage of her own mattered to a woman in 1917."  
+
 
 </details>
 
